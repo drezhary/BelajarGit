@@ -21,3 +21,13 @@ catatan2.txt(versi 2.0)
 
 dengan git
 README.MD
+
+Working Directory (modified) : File yang sedang dikerjakan
+v
+v
+Staging Area : File yang siap di commit
+v
+v
+Repository : Tempat menyimpan commit
+Setiap terjadi perpindahan alur, git tidak hanya menyimpan bentuk/isi filenya saja
+Git juga menyimpan token untuk setiap perubahan
