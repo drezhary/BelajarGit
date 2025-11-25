@@ -1,0 +1,23 @@
+VCS (Version Control System)
+    > Sistem untuk melacak perubahan pada file
+    > Sama seperti fitur checkpoint pada game
+    > Memungkinkan sebuah project dikerjakan bersama
+
+Mengapa perlu?
+    > Backup and restore
+    > Kolaborasi tim
+    > Experiment tanpa khawatir merusak kode
+
+Git x Github
+Git : Aplikasi version control lokal
+Github : Aplikasi berbasis web untuk hosting repository Git
+
+Daftar Istilah Penting Dalam Git (Glosarium)
+init = Menginisialisasi repository Git baru
+
+tanpa git
+catatan.txt(versi 1.0)
+catatan2.txt(versi 2.0)
+
+dengan git
+README.MD
